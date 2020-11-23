@@ -1,1 +1,1 @@
-Welcome to the OOP---Workshop wiki!
+Velkommen til Workshop projektet!
